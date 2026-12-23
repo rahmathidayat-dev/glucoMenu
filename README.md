@@ -10,7 +10,7 @@ Purwarupa aplikasi mobile Android untuk rekomendasi menu makanan harian bagi pen
 
 - **Autentikasi & Profil Kesehatan:** Registrasi/login berbasis JWT, pencatatan data antropometri (jenis kelamin, usia, tinggi badan, berat badan, tingkat aktivitas).
 - **Kalkulasi Kebutuhan Gizi Otomatis (PNPK Kemenkes):** Perhitungan IMT, BBI (Broca modifikasi), KEB (Harris-Benedict), energi harian, target makronutrien (60% KH / 15% Protein / 25% Lemak, guard KH min. 130 g/hari), target serat (20–35 g/hari), serta distribusi 5 slot waktu makan (Sarapan 20%, Camilan Pagi 10%, Makan Siang 30%, Camilan Sore 15%, Makan Malam 25%).
-- **Rekomendasi Menu Harian:** Penyaringan ketat (*hard constraint*) terhadap 5 kategori pangan yang dibatasi Kemenkes, penyusunan kombinasi menu berbasis *Content-Based Filtering* (CBF) + *Menu Builder* dengan penyesuaian porsi & konversi ke Ukuran Rumah Tangga (URT).
+- **Rekomendasi Menu Harian:** Penyaringan ketat (*hard constraint*) terhadap 5 kategori pangan yang dibatasi Kemenkes, penyusunan kombinasi menu berbasis *Constraint-Based Filtering* (CBF) + *Menu Builder* dengan penyesuaian porsi & konversi ke Ukuran Rumah Tangga (URT).
 - **Penjelasan & Ilustrasi AI (Fail-Safe):** Adapter Generative AI terpisah (`genai_adapter`) menggunakan Gemini API (penjelasan edukatif dengan guardrail) dan Replicate API / Flux 2 Pro (ilustrasi hidangan), lengkap dengan fallback otomatis berbasis aturan bila layanan AI tidak tersedia.
 - **Riwayat & Kalkulator IMT:** Simpan riwayat rekomendasi harian, ganti menu per slot atau buat ulang semua, serta kalkulator IMT mandiri.
 
